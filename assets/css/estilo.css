@@ -1,0 +1,405 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Open sans", sans-serif;
+}
+
+html{
+    font-size: 10px;
+}
+/* DECLARAÇÕES UNIVERSAIS */
+
+.container{
+    max-width: 114rem;
+    margin: auto;
+}
+
+h2{
+    font-family: "Oswald";
+    font-size: 3.5rem;
+    line-height: 4.5rem;
+    font-weight: bold;
+}
+
+.area-quote{
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+    font-size: 1.8rem;
+    opacity: 0.8;
+}
+
+.bars{
+    background-color: #006341;
+    width: 168px;
+    height: 22px;
+}
+
+a{
+    margin-top: 5rem;
+    display: inline-block;
+    border: 2px solid #454545;
+    padding: 10px 30px;
+    border-radius: 3px;
+    color: #454545;
+    text-decoration: none;
+    font-size: 1.6rem;
+}
+
+a:hover{
+    background-color: #454545;
+    color: white;
+}
+
+
+/* FIM DECLARAÇÕES UNIVERSAIS */
+
+ /* INICIO CABEÇALHO  */
+ #secao-banner{
+    background-image: url(../img/bg.jpg);
+    background-position: center;
+    background-size: cover;
+    height: calc(100vh - 100px);
+    
+}
+
+
+.menu{
+    display: flex;
+    height: 10rem;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #ffffff;
+}
+
+header .barra-topo{
+    height: 1rem;
+    background-color: #107050;
+}
+
+header .menu-left img{
+    width: 64px;
+    height: 64px;
+}
+
+header .menu-right{
+    display: flex;
+    align-items: center;
+}
+
+header .menu-search button img{
+    width: 16px;
+    height: 16px;
+    margin-left: -30px;
+    cursor: pointer;
+}
+
+.menu-search form{
+    display: flex;
+}
+
+.menu-search input{
+    padding: .8rem 1.5rem;
+    max-width: 25rem;
+    outline: 0;
+    width: 100%;
+    border: 1px solid #999999;
+}
+
+header button{
+    background-color: transparent;
+    border: none;
+}
+
+.menu-button img{
+    width: 23px;
+    height: 23px;
+    cursor: pointer;
+}
+
+.menu-button{
+    margin-left: 30px;
+}
+
+/* FIM CABEÇALHO */
+
+/* INICIO BANNER */
+
+.banner-content{
+    padding-top: 20rem;
+}
+
+.banner-content h1{
+    font-family: "Oswald";
+    font-size: 9rem;
+    line-height: 10rem;
+}
+
+.banner-content p{
+    margin-top: 3rem;
+    font-size: 1.6rem;
+}
+
+.banner-content img{
+    width: 148px;
+    height: 148px;
+    border-radius: 50%;
+    margin-right: 4rem;
+    border: 7px solid #107050;
+}
+
+.banner-content-img{
+    margin-top: 6rem;
+}
+
+
+/* FIM BANNER */
+
+
+/* INICIO AREA-1  */
+
+#secao-1{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+}
+
+.secao1-content{
+    padding: 8rem;
+}
+
+.secao1-text{
+    font-size: 1.6rem;
+
+}
+
+.secao1-img-right{
+    background-image: url(../img/f1.jpg);
+    background-position: center;
+    background-size: cover;
+    grid-column: 2/3;
+    grid-row: 1/3;
+}
+
+.secao1-img-left{
+    background-image: url(../img/f2.jpg);
+    background-position: center;
+    background-size: cover;
+    height: 350px;
+}
+
+
+/* FIM AREA-1 */
+
+/* INICIO AREA-2 */
+#secao-2{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+}
+
+.secao2-content{
+    padding: 8rem;
+}
+
+.secao2-text{
+    font-size: 1.6rem;
+    margin-top: 3rem;
+    
+}
+
+.secao2-img-right{
+    background-image: url(../img/f3.jpg);
+    background-position: center;
+    background-size: cover;
+    grid-column: 1/2;
+    grid-row: 1/3;
+}
+
+.secao2-img-left{
+    background-image: url(../img/f4.jpg);
+    background-position: center;
+    background-size: cover;
+    height: 350px;
+}
+
+/* FIM AREA-2 */
+
+#secao-3{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+}
+
+.secao3-content{
+    padding: 30rem 8rem;
+    background-image: url(../img/bg2.jpg);
+    background-position: left;
+    background-size: cover;
+}
+
+.secao3-text{
+    font-size: 1.6rem;
+    margin-top: 3rem;
+ 
+}
+
+.secao3-img-right{
+    background-image: url(../img/f5.jpg);
+    background-position: top;
+    background-size: cover;
+}
+
+
+
+#secao-4{
+    display: grid;
+    grid-template-columns: 45rem 1fr;
+    background-color: #e8e9ee;
+}
+
+.secao4-content{
+    padding: 15rem 8rem;
+}
+
+.secao4-text{
+    font-size: 1.6rem;
+    margin-top: 3rem;
+
+}
+
+.secao4-img-right{
+    background-image: url(../img/bg3.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+
+#secao-5{
+    display: grid;
+    grid-template-columns: 1fr;
+    background-image: url(../img/bg4.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 80rem;
+   
+}
+
+footer{
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+    background-color: #333333;
+}
+
+.texto-footer{
+    display: flex;
+    justify-content: center;
+    font-size: 1.6rem;
+    color: white;
+}
+
+
+@media (min-width:769px) and (max-width:1140px){
+    .container{
+        padding-left: 3rem;
+        padding-right: 3rem;
+    }
+    .banner-content {
+        padding-top: 5rem
+   }
+}
+
+@media (min-width:426px) and (max-width:768px){
+    .container{
+        padding-left: 4rem;
+        padding-right: 4rem;
+    }
+
+    .banner-content {
+        padding-top: 5rem
+   }
+
+
+    #secao-1 {
+        grid-template-columns: 3fr 2fr;
+    }
+
+    #secao-2 {
+        grid-template-columns: 2fr 3fr;
+    }
+
+    #secao-3 {
+        grid-template-columns: 3fr 2fr;
+    }
+
+    .secao4-img-right {
+        background-image: url(../img/bg3.jpg);
+        background-position: left;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    #secao-5 {
+        height: 60rem;
+    }
+}
+
+@media (max-width:425px){
+    .container{
+        padding-left: 3rem;
+        padding-right: 3rem;
+    }
+
+    .banner-content h1 {
+        font-size: 5rem;
+    }
+
+    .banner-content img {
+        width: 74px;
+        height: auto;
+        border-radius: 50%;
+        margin-right: 4rem;
+        border: 7px solid #107050;
+    }
+
+    .banner-content img {
+        width: 7rem;
+        height: auto;
+        border-radius: 50%;
+        margin-right: 1.1rem;
+        border: 3px solid #107050;
+    }
+
+    .menu-search input {
+        max-width: 10rem;
+    }
+    
+    #secao-1,
+    #secao-2,
+    #secao-3,
+    #secao-4 {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    .secao1-content,
+    .secao2-content,
+    .secao4-content{
+        padding: 4rem;
+    }
+    .secao3-content {
+        padding: 10rem 5rem;
+    }
+
+    #secao-5 {
+        height: 20rem;
+    }
+
+    .banner-content {
+         padding-top: 5rem
+    }
+
+}
